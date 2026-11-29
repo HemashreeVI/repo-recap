@@ -16,7 +16,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Work out the version from manifest.json
         run: |
           v=v$(python3 -c "import json;print(json.load(open('manifest.json'))['version'])")
